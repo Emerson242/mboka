@@ -1,0 +1,37 @@
+{
+  "flutter": {
+    "platforms": {
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "mboka-8dbdf",
+          "configurations": {
+            "android": "1:18079369217:android:5020f61653cd8ac60e9800",
+            "ios": "1:18079369217:ios:f6e29287d6301f9a0e9800",
+            "web": "1:18079369217:web:b5536ec4a0912c6f0e9800"
+          }
+        }
+      },
+      "android": {
+        "default": {
+          "projectId": "mboka-8dbdf",
+          "appId": "1:18079369217:android:5020f61653cd8ac60e9800",
+          "fileOutput": "android/app/google-services.json"
+        }
+      }
+    }
+  },
+  "hosting": {
+    "public": "build/web",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "18079369217",
+    "project_id": "mboka-8dbdf",
+    "storage_bucket": "mboka-8dbdf.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:18079369217:android:5020f61653cd8ac60e9800",
+        "android_client_info": {
+          "package_name": "com.example.mboka"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAfM3USuuPc_5IFMqVFhSJeD1ntE3VHwqw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
